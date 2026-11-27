@@ -1,5 +1,3 @@
-# BitcoinPricePredictionLSTM
-
 # Bitcoin Price Prediction Using Long Short-Term Memory (LSTM)
 
 ## 1. Introduction
