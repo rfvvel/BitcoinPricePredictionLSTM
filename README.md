@@ -107,11 +107,11 @@ Training loss dan validation loss digunakan untuk mengamati perkembangan model s
 
 Hasil prediksi model LSTM dibandingkan dengan harga aktual Bitcoin pada periode testing. Perbandingan tersebut divisualisasikan dalam bentuk grafik untuk mengetahui seberapa baik model mengikuti pergerakan harga Bitcoin.
 
-*[Insert Actual vs Predicted Price Graph]*
+![Actual vs Predicted Price](actual_vs_predicted.png)
 
 ### 4.3 Evaluation Metrics
 
-Performa model dievaluasi menggunakan tiga metrik berikut:
+![Model Evaluation](model_evaluation.png)
 
 - **Mean Absolute Error (MAE):** Mengukur rata-rata selisih absolut antara harga aktual dan harga prediksi.
 - **Root Mean Squared Error (RMSE):** Mengukur tingkat kesalahan prediksi dengan memberikan penalti lebih besar terhadap kesalahan yang besar.
