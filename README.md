@@ -53,8 +53,7 @@ Dataset yang digunakan merupakan data historis perdagangan Bitcoin dengan pasang
 Dataset source:
 
 https://www.kaggle.com/datasets/novandraanugrah/bitcoin-historical-datasets-2018-2024
-
-Meskipun nama file dataset menunjukkan periode 2018–2025, berdasarkan isi dataset yang digunakan, data aktual tersedia hingga 16 Juni 2026.
+ data aktual tersedia hingga 16 Juni 2026.
 
 ### Data Features
 
@@ -102,7 +101,7 @@ Model LSTM dilatih menggunakan data historis Bitcoin selama 20 epochs. Setelah p
 
 Training loss dan validation loss digunakan untuk mengamati perkembangan model selama proses training. Grafik tersebut dapat membantu mengidentifikasi apakah model mengalami underfitting atau overfitting berdasarkan perbedaan antara kedua nilai loss.
 
-*[Insert Training and Validation Loss Graph]*
+![Training and Validation Loss](train_loss.png)
 
 ### 4.2 Actual vs Predicted Price
 
